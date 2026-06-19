@@ -1,0 +1,8 @@
+.venv/
+database/ 
+__pycache__/
+
+historial.db
+usuarios.db
+
+desconocidos/
